@@ -1,8 +1,6 @@
-# Hello there, Or not.
-I do Windows modding, game modding, and programming, Remember I do not take mod requests from random people I am not familiar with.
+# Welcome 👋
 
-# What are my hobbies?
-Well, I have a lot of hobbies, Such as, programming, Windows modding, game modding, And the list goes on.
+I primarily use **C/++** to code as a hobby and do streams on YouTube. However, I'm mainly known for destroying Windows with a bunch of malware. 🛠
 
-# What are you most proud of?
-Nothing, My works don't really impress me that much. Yeah sure they do look cool, But it's just my opinion.
+I am [Listopad](https://www.youtube.com/@Listopadwad), but you can call me Adrian.
+
